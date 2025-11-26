@@ -1,9 +1,9 @@
-# Busmap admin
+# Smart-School-Bus-Tracking-System
 
 ---
 
-## Run (from `root` directory of project, e.g: ~/Documents/Busmap_admin)
-
+## Run (from `root` directory of project, e.g: ~/Documents/Smart-School-Bus-Tracking-System)
+  
 ```
 npm run dev
 npm run server
@@ -18,15 +18,15 @@ npm run server
 &rarr; Phân cụm cho 500 địa chỉ
 &rarr; Tìm tuyến tối ưu cho từng cụm
 
-1. Install: (at path: busmap_admin/)
+1. Install: (at path: Smart-School-Bus-Tracking-System/)
 
 1.1 Create ssb-optimizer_python (i have created)
-1.2 Go to: *busmap_admin/ssb-optimizer_python*, create virtual environment (venv), create venv_ssb (environment for python):
+1.2 Go to: *Smart-School-Bus-Tracking-System/ssb-optimizer_python*, create virtual environment (venv), create venv_ssb (environment for python):
 
 - [Linux] `sudo apt install python3-full`
 - Create venv: venv_ssb: `python3 -m venv venv_ssb`
 - Activate venv_ssb: `source venv_ssb/bin/activate`
-  - Check: `echo "$VIRTUAL_ENV"` &rarr; */home/nii/Documents/Busmap_admin/ssb-optimizer_python/venv_ssb*
+  - Check: `echo "$VIRTUAL_ENV"` &rarr; */home/nii/Documents/Smart-School-Bus-Tracking-System/ssb-optimizer_python/venv_ssb*
 - Install requirements for venv: `pip install -r requirements.txt`
 
 ### Structures
